@@ -16,7 +16,7 @@
 
 ## 📱 Mobile
 
-<!-- detail mobile gif -->
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/3-1.moblie/mobile-detail.gif" width="300">
 
 - 제품 상세 사진 드래그 → 모바일 환경에서 유저가 편리하게 넘겨볼 수 있는 기본적인 기능
 
