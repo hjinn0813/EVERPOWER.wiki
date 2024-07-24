@@ -16,7 +16,7 @@
 
 ## 📱 Mobile
 
-<!-- mobile main gif -->
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/3-1.moblie/mobile-main.gif" width="300">
 
 - Header, Navigation bar :
 
