@@ -1,6 +1,14 @@
-### [1. Design System](https://github.com/hjinn0813/EVERPOWER/wiki/Design-System)
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/LOGO.png" width="300">
+<br>
+<br>
 
-### 2. Summary of Key Features of EVERPOWER
+SeSAC 강동 3기 - 1차 팀 프로젝트에서 제작한 가상의 스포츠웨어 공식 쇼핑몰 'EVERPOWER'입니다.
+
+<br>
+
+## [1. Design System](https://github.com/hjinn0813/EVERPOWER/wiki/Design-System)
+
+## 2. Summary of Key Features of EVERPOWER
 
 * [Main](https://github.com/hjinn0813/EVERPOWER/wiki/Main-Page)
 * [ABOUT (web)](https://github.com/hjinn0813/EVERPOWER/wiki/ABOUT-(Web))
