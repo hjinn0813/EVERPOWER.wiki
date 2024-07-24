@@ -1,4 +1,4 @@
-# Summary of Key Features of EVERPOWER
+## Summary of Key Features of EVERPOWER
 
 * [Main](https://github.com/hjinn0813/EVERPOWER/wiki/Main-Page)
 * [ABOUT (web)](https://github.com/hjinn0813/EVERPOWER/wiki/ABOUT-(Web))
