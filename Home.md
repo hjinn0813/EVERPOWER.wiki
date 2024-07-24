@@ -1,6 +1,6 @@
-### [Design System](https://github.com/hjinn0813/EVERPOWER/wiki/Design-System)
+### [1. Design System](https://github.com/hjinn0813/EVERPOWER/wiki/Design-System)
 
-### Summary of Key Features of EVERPOWER
+### 2. Summary of Key Features of EVERPOWER
 
 * [Main](https://github.com/hjinn0813/EVERPOWER/wiki/Main-Page)
 * [ABOUT (web)](https://github.com/hjinn0813/EVERPOWER/wiki/ABOUT-(Web))
