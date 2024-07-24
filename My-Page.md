@@ -1,6 +1,6 @@
 ## 💻 Web
 
-<img src="#" width="500">
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/2-1.web/web-mypage.gif" width="700">
 
 <br>
 
