@@ -1,6 +1,6 @@
 ## 💻 Web
 
-<!-- detail web gif -->
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/2-1.web/web-detail.gif" width="700">
 
 - 사진 확대 → 작은 이미지를 클릭하면 확대되는 기능
 
