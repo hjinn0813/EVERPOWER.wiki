@@ -18,6 +18,10 @@
 
 ## 📱 Mobile
 
-<!-- man or women mobile gif -->
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/3-1.moblie/mobile-sale.gif" width="300">
+
+- 'SALE' 페이지의 Slide banner : 브랜드의 액티브한 이미지를 위한 자동 슬라이드 배너
 
 - `필터` 기능과 `보기 정렬`의 dropdown 기능을 한 공간 안에서 구현
+
+- 상품 컬러별 사진 → 컬러를 클릭 시 해당 컬러에 맞는 이미지로 미리보기 사진이 변경
