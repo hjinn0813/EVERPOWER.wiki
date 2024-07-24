@@ -1,6 +1,6 @@
 ## 💻 Web
 
-<!-- sale web gif -->
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/2-1.web/web-sale.gif" width="700">
 
 - 상품 컬러별 사진 → 컬러를 클릭 시 해당 컬러에 맞는 이미지로 미리보기 사진이 변경
 
