@@ -4,6 +4,7 @@
 
 * [Main](https://github.com/hjinn0813/EVERPOWER/wiki/Main-Page)
 * [ABOUT (web)](https://github.com/hjinn0813/EVERPOWER/wiki/ABOUT-(Web))
+* [Login/Register](https://github.com/hjinn0813/EVERPOWER/wiki/Login,-Register)
 * [MEN/WOMEN/SALE](https://github.com/hjinn0813/EVERPOWER/wiki/MEN,-WOMEN,-SALE)
 * [Detail](https://github.com/hjinn0813/EVERPOWER/wiki/Detail-(%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0))
 * [EVENT](https://github.com/hjinn0813/EVERPOWER/wiki/EVENT)
