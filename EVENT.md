@@ -1,6 +1,6 @@
 ## 💻 Web
 
-<!-- web event gif -->
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/2-1.web/web-event.gif" width="700">
 
 - Slide banner → 자동/수동 모두 기능하도록 구현
 
