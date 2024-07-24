@@ -2,7 +2,7 @@
 
 **사이트 전체의 첫인상이기 때문에 심플하고 깔끔한 느낌으로 제작**
 
-<!-- web main gif -->
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/web-main.png" width="500">
 
 - Navigation bar → 클릭하면 주황색으로 변경되며 해당 페이지로 이동, 호버하면 오픈되는 Mega menu
 
@@ -16,6 +16,7 @@
 
 ## 📱 Mobile
 
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/mobile-main.png" width="300">
 <img src="https://github.com/hjinn0813/EVERPOWER/blob/main/3-1.moblie/mobile-main.gif" width="300">
 
 - Header, Navigation bar :
