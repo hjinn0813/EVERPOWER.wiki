@@ -10,7 +10,9 @@
 
 ## 📱 Mobile
 
-<!-- mobile event gif -->
+<img src="https://github.com/hjinn0813/EVERPOWER/blob/main/3-1.moblie/mobile-event.gif" width="300">
+
+- Slide banner → 자동/수동 모두 기능하도록 구현
 
 - 출석체크 stamp 기능 추가 → 유저의 방문 횟수와 체류시간을 늘릴 수 있는 기능
 
